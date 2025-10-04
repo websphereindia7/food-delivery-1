@@ -1,0 +1,58 @@
+[
+    {
+        "id":1,
+        "name": "Chicken Biryani",
+        "price": "Rs.450/-",
+        "image": "images/Chicken-Biryani.png"
+
+    },
+    {
+        "id":2,
+        "name": "Chicken Lollipop",
+        "price": "Rs.300/-",
+        "image": "images/Chicken-Lollipop.png"
+
+    },
+    {
+        "id":3,
+        "name": "Noodles",
+        "price": "Rs.350/-",
+        "image": "images/Noodles.png"
+
+    },
+    {
+        "id":4,
+        "name": "Chicken Fried Rice",
+        "price": "Rs.400/-",
+        "image": "images/Chicken-Fried-Rice.png"
+
+    },
+    {
+        "id":5,
+        "name": "Spring Roll",
+        "price": "Rs.250/-",
+        "image": "images/spring-roll.png"
+
+    },
+    {
+        "id":6,
+        "name": "Chicken Manchurian",
+        "price": "Rs.350/-",
+        "image": "images/Chicken-Manchurian.png"
+
+    },
+    {
+        "id":7,
+        "name": "Lasagna",
+        "price": "Rs.350/-",
+        "image": "images/lasagna.png"
+
+    },
+    {
+        "id":8,
+        "name": "Sandwich",
+        "price": "Rs.250/-",
+        "image": "images/sandwich.png"
+
+    }
+]

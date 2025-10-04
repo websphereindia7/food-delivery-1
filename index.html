@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery Website
+    </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="style.css">
+   <script defer src="main.js"></script> 
+</head>
+<body>
+
+<!-- header part -->
+<header>
+<nav class="navbar flex between wrapper">
+<a href="#" class="logo">EatHub.</a>
+
+<!-- desktop menu -->
+<ul class="navlist flex gap-3">
+    <li>
+        <a href="#">Home</a>
+    </li>
+    <li>
+        <a href="#service">Service</a>
+    </li>
+    <li>
+        <a href="#menu">Menu</a>
+    </li>
+    <li>
+        <a href="#review">Review</a>
+    </li>
+    <li>
+        <a href="#download-app">Our Application</a>
+    </li>
+    <li>
+        <a href="#newsletter">Newsletter</a>
+    </li>
+</ul>
+<div class="desktop-action flex gap-2">
+    <a href="#" class="cart-icon"><i class="fa-solid fa-bag-shopping"></i><span class="cart-value">0</span></a>
+    <a href="#" class="btn">Sign In &nbsp;<i class="fa-solid fa-right-to-bracket"></i></a>
+    <a href="#" class="hamburger"><i class="fa-solid fa-bars"></i></a>
+</div>
+
+<!-- mobile menu -->
+
+<ul class="mobile-menu">
+       <li>
+        <a href="#">Home</a>
+    </li>
+    <li>
+        <a href="#service">Service</a>
+    </li>
+    <li>
+        <a href="#menu">Menu</a>
+    </li>
+    <li>
+        <a href="#review">Review</a>
+    </li>
+    <li>
+        <a href="#download-app">Our Application</a>
+    </li>
+    <li>
+        <a href="#newsletter">Newsletter</a>
+    </li>
+    <li>
+    <a href="#" class="btn">Sign In &nbsp;<i class="fa-solid fa-right-to-bracket"></i></a></li>
+</ul>
+
+</nav>
+
+
+</header>
+
+<!-- section part -->
+<main>
+    <section>
+        <div class="hero-section flex wrapper gap-4">
+            <div class="content">
+                <h1>Taste happiness in every <span>bite</span></h1>
+                <p class="para">Delicious meals crafted for you, <br>delivered with care.</p>
+                <div class="flex gap-2">
+                    <a href="#menu" class="btn"> Order Now</a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="image-container">
+                <img src="images/delivery-boy-1.png" width= 90%>
+            </div>
+        </div>
+    </section>
+    <section id="service">
+        <div class="wrapper p-top">
+            <div class="text-center">
+            <h5>Our Services</h5>
+            <h2>How does it work?</h2>
+            </div>
+            <div class="flex text-center mt-4 gap-4">
+                <div class="service-card">
+                <div class="images-container">
+                    <img src="images/easy-order.png">
+                </div>  
+                <h3>Easy to Order</h3>  
+                <p>Enjoy a hassle-free food ordering experience.</p>
+                </div>
+                <div class="service-card">
+                <div class="images-container">
+                    <img src="images/fast-delivery-1.png">
+                </div>  
+                <h3>Fast Delivery</h3>  
+                <p>We ensure lightning-fast delivery right to your doorstep.</p>
+                </div>
+                <div class="service-card">
+                <div class="images-container">
+                    <img src ="images/best-quality-1.png">
+                </div>  
+                <h3>Best Quality</h3>  
+                <p>Experience top-notch quality with every bite you take.</p>
+                </div>
+            </div>
+        </div>
+    </section> 
+    <section id="menu">
+        <div class="wrapper p-top">
+            <div class="text-center">
+            <h5>Our Menu</h5>
+            <h2>The Most Popular Dishes</h2>
+            </div>
+            <div class="card-list text-center flex mt-4 gap-2">
+                <!--<div class="order-card">
+                    <div class="card-image">
+                        <img src="images/Chicken-Biryani.png">
+                    </div>
+                    <h4>Chicken Biryani</h4>
+                    <h4 class="price">Rs.350/-</h4>                   
+                    <a href="#" class="btn card-btn">Add to Cart</a>
+                </div> -->
+            </div>
+
+            <!-- cart tab -->
+
+            <div class="cart-tab">
+                <h3>Your Cart</h3>
+
+                <div class="cart-list">
+                        <!-- <div class="item">
+                            <div class="item-image">
+                                <img src="images/Chicken-Biryani.png">
+                            </div>
+                            <div>
+                                <h4>Chicken-Biryani</h4>
+                                <h4 class="item-total">Rs.350/-</h4>
+                            </div>
+                            <div class="flex">
+                                <a href="#" class="quantity-btn"><i class="fa-solid fa-minus"></i></a>
+                                <h4 class="quantity-value">1</h4>
+                                <a href="#" class="quantity-btn"><i class="fa-solid fa-plus"></i></a>
+                            </div>
+                        </div> -->
+                </div>
+                <div class="total-container">
+                    <h4>Total:</h4>
+                    <h4 class="cart-total">Rs. 0.00/-</h4>
+                </div>
+                <div class="btn-container flex gap-2">
+                    <a href="#" class="btn close-btn">Close</a>
+                    <a href="#" class="btn">Check Out</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="review">
+        <div class="wrapper p-top flex gap-3">
+            <div class="image-container">
+                <img src="images/delivery-boy-2.png">
+            </div>
+            <div class="review-container">
+                <h5>What People Love About Us?</h5>
+                <h2>Hear directly from our customers</h2>
+
+                <div class="swiper mySwiper">
+                <div class="swiper-wrapper mt-4">
+                <div class="swiper-slide">
+                <div class="flex gap-2">
+                <div class="profile">
+                    <img src="images/Review-1.png">
+                </div>
+                <div>
+            <h4>Guy Rodrigz</h4>
+            <div class="mt-half">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+        </div>
+    </div>  
+    <p class="para">EatHub never disappoints! The food is always fresh, delicious, and delivered faster than I expect. Definitely my go-to whenever I’m craving something tasty.</p>
+    </div>
+
+     <div class="swiper-slide">
+    <div class="flex gap-2">
+        <div class="profile">
+            <img src="images/Review-2.png">
+    </div>
+        <div>
+            <h4>Soumiya Verma</h4>
+            <div class="mt-half">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half"></i>
+            </div>
+        </div>
+    </div>  
+    <p class="para">I love how easy it is to order from EatHub. The app is super simple, and the meals come hot and perfectly packed. Quality and service are top-notch!</p>
+    </div>
+
+    <div class="swiper-slide">
+    <div class="flex gap-2">
+        <div class="profile">
+            <img src="images/Review-3.png">
+    </div>
+        <div>
+            <h4>Kaushiki Datta</h4>
+            <div class="mt-half">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+        </div>
+    </div>  
+    <p class="para">Great food and quick delivery! I tried their pasta and burgers, and both were amazing. A little more variety on the menu would make it perfect.</p>
+    </div>
+
+    <div class="swiper-slide">
+    <div class="flex gap-2">
+        <div class="profile">
+            <img src="images/Review-4.png">
+    </div>
+        <div>
+            <h4>Jay Kumar</h4>
+            <div class="mt-half">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half"></i>
+            </div>
+        </div>
+    </div>  
+    <p class="para">EatHub makes my busy days so much easier. Ordering is quick, delivery is on time, and the food always tastes homemade. Highly recommend!</p>
+    </div>
+
+    </div>
+    <div class="flex between">
+        <a href="#" class="arrow" id="previous"><i class="fa-solid fa-arrow-left"></i></a>
+        <a href="#" class="arrow" id="next"><i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+        </div>
+        </div>
+    </section>
+    <section id="download-app">
+        <div class="wrapper p-top">
+            <div class="app-container flex between">
+                <div class="image-container">
+                <img src="images/mobile-app.png">
+            </div>
+
+            <div class="content">
+                <h5 class="sub-heading">Our Application</h5>
+                <h2 class="heading">Easist Way To <br>Order Your Food</h2>
+                <p class="para">Craving solved in minutes <br>order food anytime, anywhere!</p>
+                <a href="#" class="btn">Try Our App</a>
+            </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="newsletter">
+        <div class="wrapper p-top">
+            <div class="text-center">
+                <h5>Our Subscription</h5>
+            <h2>Subscribe To Our Newletter</h2>
+            <p class="para m-auto">Subscribe to our newsletter and never miss an update.</p>
+
+            <!-- Newsletter Form -->
+      <form id="newsletterForm" action="https://formspree.io/f/xqaylzpo" method="POST" class="input-container flex">
+            <input type="email" name="email" id="email" placeholder="Enter your Email Address" autocomplete="off">
+                <button type="submit" class="btn">Subscribe</button>
+      </form>
+           
+      <!-- Message -->
+      <p id="newsletterMsg" class="para m-auto" style="margin-top:1rem; font-weight:600;"></p>  
+        </div>
+        </div>
+    </section>
+</main>
+<button id="backToTop" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- footer section -->
+<footer>
+<div class="footer-container">
+    <div class="flex wrapper gap-4">
+    <div class="footer-wrapper">
+        <a href="#" class="logo">EatHub.</a>
+        <p class="mt-one-half">Delicious meals crafted for you, <br>delivered with care.</p>
+        <div class="flex gap-2 mt-one-half">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+    </div>
+    <ul class="footer-wrapper">
+        <li>
+            <h4>Our Menu</h4>
+        </li>
+        <li class="mt-one-half">
+            <a href="#menu" class="footer-link">Special Dish</a></li>
+            <li class="mt-one-half">
+            <a href="#service" class="footer-link">Our Services</a></li>
+            <li class="mt-one-half">
+            <a href="#download-app" class="footer-link">Try Our App</a></li>
+    </ul>
+    <ul class="footer-wrapper">
+        <li>
+            <h4>Our Company</h4>
+        </li>
+        <li class="mt-one-half">
+            <a href="#" class="footer-link">Why EatHub</a></li>
+            <li class="mt-one-half">
+            <a href="#" class="footer-link">Partner With Us</a></li>
+            <li class="mt-one-half">
+            <a href="#" class="footer-link">About Us</a></li>
+            <li class="mt-one-half">
+            <a href="#" class="footer-link">FAQ's</a></li>
+    </ul>
+    <ul class="footer-wrapper">
+        <li> 
+            <h4>Support</h4>
+        </li>
+        <li class="mt-one-half">
+            <a href="#" class="footer-link">My Account</a></li>
+            <li class="mt-one-half">
+            <a href="#" class="footer-link">Support Center</a></li>
+            <li class="mt-one-half">
+            <a href="#" class="footer-link">Feedback</a></li>
+            <li class="mt-one-half">
+            <a href="#" class="footer-link">Contact Us</a></li>
+    </ul>
+    </div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script defer src="main.js"></script>
+
+
+</body>
+</html>
